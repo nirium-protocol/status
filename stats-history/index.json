@@ -521,6 +521,14 @@
       "file": "stats-history/snapshots/2026-11-28.json",
       "rawUrl": "https://raw.githubusercontent.com/nirium-protocol/status/master/stats-history/snapshots/2026-11-28.json",
       "archiveOrgUrl": "http://web.archive.org/web/20261127015055/https://nirium.xyz/stats"
+    },
+    {
+      "date": "2026-11-29",
+      "capturedAt": "2026-11-29T15:38:00.782Z",
+      "sha256": "31da214ad75769b47781faa241b3c4ba5a715c79976c538fe0cd12beb6c3f594",
+      "file": "stats-history/snapshots/2026-11-29.json",
+      "rawUrl": "https://raw.githubusercontent.com/nirium-protocol/status/master/stats-history/snapshots/2026-11-29.json",
+      "archiveOrgUrl": "http://web.archive.org/web/20261129153908/https://nirium.xyz/stats"
     }
   ]
 }
