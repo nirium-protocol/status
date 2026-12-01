@@ -15,10 +15,6 @@ sites:
     url: https://nirium-agent-mainnet.fly.dev/api/audit/info
   - name: "[Mainnet] Reporting"
     url: https://nirium-agent-mainnet.fly.dev/api/reporting/info
-  - name: "[Mainnet] Treasury (invite-only)"
-    url: https://nirium-agent-mainnet.fly.dev/api/treasury/info
-  - name: "[Mainnet] Payouts (invite-only)"
-    url: https://nirium-agent-mainnet.fly.dev/api/payroll/info
   - name: "[Mainnet] Market ($0.05, x402)"
     slug: mainnet-market-0-05-x402-mpp
     url: https://nirium-agent-mainnet.fly.dev/api/v1/premium/market
@@ -29,19 +25,15 @@ sites:
     slug: mainnet-mpp
     url: https://nirium-agent-mainnet.fly.dev/api/v1/mpp/info
 
-  # --- Testnet (Box A — nirium-agent.fly.dev, full feature set) ---
+  # --- Testnet (Box A — nirium-agent.fly.dev) ---
+  # Treasury, Payouts and the escrow pilot were tested only with team funds and
+  # discontinued on 30 Nov / 1 Dec 2026; their monitors were removed on 1 Dec.
   - name: "[Testnet] Agent"
     url: https://nirium-agent.fly.dev/health
   - name: "[Testnet] Audit Trail"
     url: https://nirium-agent.fly.dev/api/audit/info
   - name: "[Testnet] Reporting"
     url: https://nirium-agent.fly.dev/api/reporting/info
-  - name: "[Testnet] Treasury"
-    url: https://nirium-agent.fly.dev/api/treasury/info
-  - name: "[Testnet] Payouts"
-    url: https://nirium-agent.fly.dev/api/payroll/info
-  - name: "[Testnet] Escrow (Trustless Work)"
-    url: https://nirium-agent.fly.dev/api/payroll/escrow/info
   - name: "[Testnet] Market ($0.05, x402)"
     slug: testnet-market-0-05-x402-mpp
     url: https://nirium-agent.fly.dev/api/v1/premium/market
@@ -90,9 +82,7 @@ status-website:
     and of the Solana and Avalanche x402 markets and receipt explorers. A paid
     endpoint ($0.05 on Stellar, $0.01 on Solana and Avalanche) returning 402
     Payment Required counts as healthy: that is its correct response when no
-    valid payment was sent. Items marked
-    invite-only are access-gated by design (see nirium.xyz/compliance), not
-    a testnet-vs-mainnet feature gap.
+    valid payment was sent.
   navbar:
     - title: Status
       href: /
@@ -113,7 +103,7 @@ status-website:
   # go here instead of metaTags, or Facebook/LinkedIn/Slack unfurl blank.
   customHeadHtml: |
     <meta property="og:title" content="Nirium Status" />
-    <meta property="og:description" content="Real-time status of the Nirium public API, split by mainnet and testnet." />
+    <meta property="og:description" content="Real-time status of the Nirium public API, split by network." />
     <meta property="og:image" content="https://nirium.xyz/branding-nirium/png/social-banner-1200x630.png" />
     <meta property="og:url" content="https://nirium-protocol.github.io/status/" />
     <meta property="og:type" content="website" />
