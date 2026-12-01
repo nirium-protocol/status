@@ -44,7 +44,7 @@ sites:
     slug: testnet-mpp
     url: https://nirium-agent.fly.dev/api/v1/mpp/info
 
-  # --- Solana and Avalanche (since 27 Nov 2026) ---
+  # --- Solana and Avalanche (since 27 Nov 2026), Base and Arbitrum (since 1 Dec 2026) ---
   # The markets sell each chain's network data for $0.01 USDC; 402 is their healthy answer with no payment.
   # They stop when idle and take about 12 s to wake, inside Upptime's defaults (60 s timeout, degraded over 60 s).
   # The paid route is checked, not only /health: on 27 Nov /health answered while the paid route failed.
@@ -57,6 +57,18 @@ sites:
   - name: "[Avalanche mainnet] Market ($0.01, x402)"
     slug: avalanche-mainnet-market
     url: https://nirium-market-avalanche.fly.dev/v1/market
+    expectedStatusCodes:
+      - 200
+      - 402
+  - name: "[Base mainnet] Market ($0.01, x402)"
+    slug: base-mainnet-market
+    url: https://nirium-market-base.fly.dev/v1/market
+    expectedStatusCodes:
+      - 200
+      - 402
+  - name: "[Arbitrum One] Market ($0.01, x402)"
+    slug: arbitrum-one-market
+    url: https://nirium-market-arbitrum.fly.dev/v1/market
     expectedStatusCodes:
       - 200
       - 402
@@ -79,8 +91,8 @@ status-website:
     Checks are scheduled every 5 minutes; GitHub runs scheduled jobs late,
     sometimes hours apart. They go directly against the live endpoints of
     nirium-agent.fly.dev (testnet) and nirium-agent-mainnet.fly.dev (mainnet),
-    and of the Solana and Avalanche x402 markets and receipt explorers. A paid
-    endpoint ($0.05 on Stellar, $0.01 on Solana and Avalanche) returning 402
+    and of the Solana, Avalanche, Base and Arbitrum x402 markets and the receipt
+    explorers. A paid endpoint ($0.05 on Stellar, $0.01 on the other networks) returning 402
     Payment Required counts as healthy: that is its correct response when no
     valid payment was sent.
   navbar:
