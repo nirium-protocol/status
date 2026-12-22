@@ -1,0 +1,310 @@
+{
+  "auditTrailAnchors": {
+    "count": null,
+    "last30Days": {
+      "count": null,
+      "from": null
+    },
+    "lastAnchoredAt": null,
+    "note": "Nirium's own live reporting API - not a third party, hit the link yourself to see the raw response.",
+    "since": "2026-01-01",
+    "source": "https://nirium-agent-mainnet.fly.dev/api/reporting/summary?network=mainnet&from=2026-01-01",
+    "unlabeledCount": null
+  },
+  "builtWithNirium": [
+    {
+      "checks": {
+        "endpoint": {
+          "checked": false,
+          "error": "The operation was aborted due to timeout",
+          "is402": false,
+          "status": null
+        },
+        "packageJson": {
+          "checked": false,
+          "dependsOnNirium": false,
+          "error": "The operation was aborted due to timeout",
+          "version": null
+        }
+      },
+      "endpoint": "https://remesa-tia-backend.vercel.app/premium/fx",
+      "githubUser": "Edgadafi",
+      "kind": "x402-seller",
+      "packageJsonUrl": "https://github.com/Edgadafi/remesa-liquidez/blob/bb9d14b53c37b0662697a8a4c8a4c9c62826764a/backend/package.json",
+      "repoUrl": "https://github.com/Edgadafi/remesa-liquidez",
+      "settlements": {
+        "checked": false,
+        "count": null,
+        "error": "The operation was aborted due to timeout",
+        "freshness": {
+          "asOf": null,
+          "error": "The operation was aborted due to timeout",
+          "status": "unavailable"
+        },
+        "payTo": null
+      },
+      "sourceRefs": [
+        {
+          "label": "x402Serve() on /premium",
+          "url": "https://github.com/Edgadafi/remesa-liquidez/blob/bb9d14b53c37b0662697a8a4c8a4c9c62826764a/backend/src/app.ts#L165"
+        },
+        {
+          "label": "x402Serve() on /v1",
+          "url": "https://github.com/Edgadafi/remesa-liquidez/blob/bb9d14b53c37b0662697a8a4c8a4c9c62826764a/backend/src/app.ts#L178"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "checked": false,
+        "error": "The operation was aborted due to timeout",
+        "mentionsNirium": false,
+        "ok": false,
+        "status": null
+      },
+      "company": "AgentLedger",
+      "companyUrl": "https://agentpayments.fi/",
+      "connectorUrl": "https://agentpayments.fi/connectors/nirium/",
+      "kind": "connector",
+      "network": "unknown",
+      "statedScope": {
+        "noRealFunds": false,
+        "privateProofOfConcept": false
+      }
+    },
+    {
+      "checks": {
+        "code": {
+          "checked": false,
+          "error": "The operation was aborted due to timeout",
+          "ok": false,
+          "status": null
+        },
+        "pr": {
+          "checked": false,
+          "merged": false,
+          "mergedAt": null,
+          "mergedBy": null
+        },
+        "records": [
+          {
+            "anchoredAt": "2026-12-12T14:47:21.155Z",
+            "cid": "QmNwH8xb8H9i1VwUKd6EKGBMPWj6PqbMDxkLDULSAXX3DM",
+            "keyMatches": true,
+            "loaded": true,
+            "networkMatches": true,
+            "signatureValid": true
+          },
+          {
+            "anchoredAt": "2026-12-12T15:57:08.947Z",
+            "cid": "QmTiKPDFq1hj8tc3qXciYt9wgpw99aRFBKiEQgooifLZZs",
+            "keyMatches": true,
+            "loaded": true,
+            "networkMatches": true,
+            "signatureValid": true
+          }
+        ]
+      },
+      "codeUrl": "https://github.com/Shamba-Records-Limited/microvault/blob/testnet/pkg/attest/nirium/nirium.go",
+      "company": "Shamba Records (microvault)",
+      "companyUrl": "https://github.com/Shamba-Records-Limited/microvault",
+      "kind": "record-integration",
+      "network": "testnet",
+      "prNumber": 262,
+      "prUrl": "https://github.com/Shamba-Records-Limited/microvault/pull/262",
+      "signerKey": "GAELQGSVWDDSPWJF76AWODY4SZOONEWFG2TSWR3P3WGUDA5G2Z7BD5IE"
+    }
+  ],
+  "communityContributions": null,
+  "escrowReleases": null,
+  "externalMergedPRs": null,
+  "freshness": {
+    "community": {
+      "asOf": null,
+      "error": "source answered incompletely",
+      "status": "unavailable"
+    },
+    "externalPRs": {
+      "asOf": null,
+      "error": "source answered incompletely",
+      "status": "unavailable"
+    },
+    "npm": {
+      "nirium": {
+        "asOf": null,
+        "error": "source answered incompletely",
+        "status": "unavailable"
+      },
+      "nirium-cli": {
+        "asOf": null,
+        "error": "source answered incompletely",
+        "status": "unavailable"
+      },
+      "nirium-mcp": {
+        "asOf": null,
+        "error": "source answered incompletely",
+        "status": "unavailable"
+      },
+      "nirium-pollar-adapter": {
+        "asOf": null,
+        "error": "source answered incompletely",
+        "status": "unavailable"
+      }
+    },
+    "pypi": {
+      "asOf": null,
+      "error": "The operation was aborted due to timeout",
+      "status": "unavailable"
+    },
+    "rebalances": {
+      "asOf": null,
+      "error": "The operation was aborted due to timeout",
+      "status": "unavailable"
+    },
+    "reporting": {
+      "asOf": null,
+      "error": "source answered incompletely",
+      "status": "unavailable"
+    },
+    "x402": {
+      "asOf": null,
+      "error": "The operation was aborted due to timeout",
+      "status": "unavailable"
+    }
+  },
+  "generatedAt": "2026-12-22T00:26:27.537Z",
+  "integrations": [
+    {
+      "badge": "Built by Nirium · reviewed and merged by Pollar",
+      "checks": {
+        "items": [
+          {
+            "detail": "The operation was aborted due to timeout",
+            "label": "demo URL responds 200",
+            "ok": false
+          }
+        ],
+        "ok": false
+      },
+      "demoUrl": "https://nirium-pollar-x402-demo.vercel.app/",
+      "description": "x402 payment with Pollar login (Google/email, no wallet required)",
+      "links": [
+        {
+          "label": "pollar-xyz/pollar-apps#30",
+          "url": "https://github.com/pollar-xyz/pollar-apps/pull/30"
+        }
+      ],
+      "name": "Nirium × Pollar",
+      "network": "unknown"
+    },
+    {
+      "badge": "Built by Nirium · reviewed and merged by AgentRail",
+      "checks": {
+        "items": [
+          {
+            "label": "PR #68 merged in AgentRail",
+            "ok": false
+          },
+          {
+            "label": "PR #70 merged in AgentRail",
+            "ok": false
+          },
+          {
+            "detail": "null",
+            "label": "receipts provider still on their main branch",
+            "ok": false
+          },
+          {
+            "detail": "unknown",
+            "label": "network read from the provider’s default node",
+            "ok": false
+          }
+        ],
+        "ok": false
+      },
+      "demoUrl": "https://github.com/SorobanAgents/agentrail#-optional-public-receipts",
+      "description": "Opt-in public receipts for AgentRail agent spends and proof-of-task results: only a SHA-256 hash is anchored, checkable at nirium.xyz/verify. Off the payment path, so a failed anchor never blocks a spend.",
+      "links": [
+        {
+          "label": "SorobanAgents/agentrail#68",
+          "url": "https://github.com/SorobanAgents/agentrail/pull/68"
+        },
+        {
+          "label": "SorobanAgents/agentrail#70",
+          "url": "https://github.com/SorobanAgents/agentrail/pull/70"
+        }
+      ],
+      "name": "Nirium × AgentRail",
+      "network": "unknown",
+      "origin": {
+        "links": [
+          {
+            "label": "PR #71",
+            "status": null,
+            "url": "https://github.com/SorobanAgents/agentrail/pull/71"
+          },
+          {
+            "label": "its testnet receipt",
+            "status": null,
+            "url": "https://nirium.xyz/verify?cid=QmaYP7Lr2kRGLrdPHf1BYwLz7nSk9aC4xyU8s2ageGypm4"
+          }
+        ],
+        "text": "AgentRail then built on it in its own repo: a PR by its founder settles pipeline spends on testnet and anchors receipts signed by the agent’s own key. Their work, on testnet - not counted as usage."
+      }
+    },
+    {
+      "badge": "Built by Nirium · Stellar testnet",
+      "checks": {
+        "items": [
+          {
+            "detail": "null",
+            "label": "public URL responds 200",
+            "ok": false
+          },
+          {
+            "detail": "null",
+            "label": "game build is served",
+            "ok": false
+          }
+        ],
+        "ok": false
+      },
+      "demoUrl": "https://nirium.xyz/play",
+      "description": "A Unity game where each action went through an x402 payment gate on Stellar testnet. The payment gate has been paused since 27 Nov 2026; the game page still loads.",
+      "links": [],
+      "name": "Nirium Play",
+      "network": "testnet",
+      "origin": {
+        "links": [
+          {
+            "label": "issue #70",
+            "status": null,
+            "url": "https://github.com/nirium-protocol/nirium/issues/70"
+          },
+          {
+            "label": "PR #82",
+            "status": null,
+            "url": "https://github.com/nirium-protocol/nirium/pull/82"
+          }
+        ],
+        "text": "The x402 gate for Unity came out of GrantFox campaign issue #70; the community PR that solved it was merged."
+      }
+    }
+  ],
+  "network": "mainnet",
+  "npm": {
+    "nirium": null,
+    "nirium-cli": null,
+    "nirium-mcp": null,
+    "nirium-pollar-adapter": null
+  },
+  "payoutsSettledRuns": {
+    "count": null,
+    "since": "2026-01-01",
+    "source": "https://nirium-agent-mainnet.fly.dev/api/reporting/summary?network=mainnet&from=2026-01-01"
+  },
+  "pypi": null,
+  "reportingRecords": null,
+  "treasuryRebalances": null,
+  "x402Settlements": null
+}
