@@ -5,44 +5,56 @@ sites:
   # --- Frontend (nirium.xyz) ---
   - name: nirium.xyz
     url: https://nirium.xyz/
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
   - name: API Keys Console
     url: https://nirium.xyz/keys
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
 
   # --- Mainnet (Box B — nirium-agent-mainnet.fly.dev, receive-only, no signing key in the process) ---
   - name: "[Mainnet] Agent"
     url: https://nirium-agent-mainnet.fly.dev/health
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
   - name: "[Mainnet] Audit Trail"
     url: https://nirium-agent-mainnet.fly.dev/api/audit/info
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
   - name: "[Mainnet] Reporting"
     url: https://nirium-agent-mainnet.fly.dev/api/reporting/info
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
   - name: "[Mainnet] Market ($0.05, x402)"
     slug: mainnet-market-0-05-x402-mpp
     url: https://nirium-agent-mainnet.fly.dev/api/v1/premium/market
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
     expectedStatusCodes:
       - 200
       - 402
   - name: "[Mainnet] MPP (experimental, info endpoint)"
     slug: mainnet-mpp
     url: https://nirium-agent-mainnet.fly.dev/api/v1/mpp/info
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
 
   # --- Testnet (Box A — nirium-agent.fly.dev) ---
   # Treasury, Payouts and the escrow pilot were tested only with team funds and
   # discontinued on 30 Nov / 1 Dec 2026; their monitors were removed on 1 Dec.
   - name: "[Testnet] Agent"
     url: https://nirium-agent.fly.dev/health
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
   - name: "[Testnet] Audit Trail"
     url: https://nirium-agent.fly.dev/api/audit/info
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
   - name: "[Testnet] Reporting"
     url: https://nirium-agent.fly.dev/api/reporting/info
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
   - name: "[Testnet] Market ($0.05, x402)"
     slug: testnet-market-0-05-x402-mpp
     url: https://nirium-agent.fly.dev/api/v1/premium/market
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
     expectedStatusCodes:
       - 200
       - 402
   - name: "[Testnet] MPP (experimental, info endpoint)"
     slug: testnet-mpp
     url: https://nirium-agent.fly.dev/api/v1/mpp/info
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
 
   # --- Solana and Avalanche (since 27 Nov 2026), Base and Arbitrum (since 1 Dec 2026) ---
   # The markets sell each chain's network data for $0.01 USDC; 402 is their healthy answer with no payment.
@@ -51,33 +63,39 @@ sites:
   - name: "[Solana mainnet] Market ($0.01, x402)"
     slug: solana-mainnet-market
     url: https://nirium-market-solana.fly.dev/v1/market
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
     expectedStatusCodes:
       - 200
       - 402
   - name: "[Avalanche mainnet] Market ($0.01, x402)"
     slug: avalanche-mainnet-market
     url: https://nirium-market-avalanche.fly.dev/v1/market
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
     expectedStatusCodes:
       - 200
       - 402
   - name: "[Base mainnet] Market ($0.01, x402)"
     slug: base-mainnet-market
     url: https://nirium-market-base.fly.dev/v1/market
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
     expectedStatusCodes:
       - 200
       - 402
   - name: "[Arbitrum One] Market ($0.01, x402)"
     slug: arbitrum-one-market
     url: https://nirium-market-arbitrum.fly.dev/v1/market
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
     expectedStatusCodes:
       - 200
       - 402
   - name: "[Solana] Receipt explorer"
     slug: solana-explorer
     url: https://nirium.xyz/solana/explorer
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
   - name: "[Avalanche] Receipt explorer"
     slug: avalanche-explorer
     url: https://nirium.xyz/avalanche/explorer
+    icon: https://nirium.xyz/branding-nirium/png/favicon-32.png
 
 status-website:
   baseUrl: /status

@@ -5,7 +5,7 @@
 # Once a day: takes a dated snapshot of https://nirium.xyz/api/stats,
 # commits it (git history = a public, diffable record of what the page said
 # on any past date), and asks the Wayback Machine to archive the rendered
-# /stats page so the same numbers are independently preserved off our own
+# /proof page so the same numbers are independently preserved off our own
 # infrastructure too.
 name: Stats Archive
 on:
@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   archive:
-    name: Snapshot + archive nirium.xyz/stats
+    name: Snapshot + archive nirium.xyz/proof
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -56,7 +56,7 @@ jobs:
           # generatedAt. If it never is, fail (no commit) rather than record
           # yesterday's numbers under today's date; the evening run tries again.
           # A missed day is never filled in afterwards.
-          curl -s -m 60 -o /dev/null "https://nirium.xyz/stats" || true
+          curl -s -m 60 -o /dev/null "https://nirium.xyz/proof" || true
           fresh=0
           for attempt in 1 2 3 4 5 6 7 8; do
             # Fail the job (no commit) rather than record a broken/empty read.
@@ -96,9 +96,9 @@ jobs:
         continue-on-error: true
         run: |
           curl -s -m 60 -X POST "https://web.archive.org/save/" \
-            --data-urlencode "url=https://nirium.xyz/stats" -o /tmp/wb.html || true
+            --data-urlencode "url=https://nirium.xyz/proof" -o /tmp/wb.html || true
           sleep 20
-          curl -s -m 30 "https://archive.org/wayback/available?url=nirium.xyz/stats" -o /tmp/avail.json || echo '{}' > /tmp/avail.json
+          curl -s -m 30 "https://archive.org/wayback/available?url=nirium.xyz/proof" -o /tmp/avail.json || echo '{}' > /tmp/avail.json
           url=$(python3 -c "
           import json
           try:
